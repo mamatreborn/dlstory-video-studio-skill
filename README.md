@@ -40,23 +40,6 @@ dlstory-video-studio-skill/
 
 `SKILL.md` dibuat ringkas, sedangkan detail tiap tahap dimuat dari folder `references/` hanya saat diperlukan.
 
-## Instalasi
-
-**Claude Code**
-
-Salin folder skill ke direktori skill pribadi atau proyek:
-
-```bash
-# Pribadi (semua proyek)
-cp -r skills/dlstory-video-studio ~/.claude/skills/
-
-# Khusus satu proyek
-mkdir -p .claude/skills && cp -r skills/dlstory-video-studio .claude/skills/
-```
-
-**Claude.ai**
-
-Kompres folder `dlstory-video-studio` menjadi ZIP (folder skill berada di akar ZIP), lalu unggah melalui pengaturan Skills. Lokasi menu dapat berbeda antarversi aplikasi.
 
 ## Cara Pakai
 
@@ -68,19 +51,6 @@ Kompres folder `dlstory-video-studio` menjadi ZIP (folder skill berada di akar Z
 
 Daftar lengkap perintah ada di `skills/dlstory-video-studio/SKILL.md`.
 
-## Publikasi ke GitHub
-
-```bash
-cd dlstory-video-studio-skill
-git init
-git add .
-git commit -m "Rilis awal: DLSTORY Digital Video Studio AI Pro"
-git branch -M main
-git remote add origin https://github.com/USERNAME/dlstory-video-studio-skill.git
-git push -u origin main
-```
-
-Ganti `mamatreborn` dengan nama akun GitHub Anda, dan buat repositori kosong bernama `dlstory-video-studio-skill` terlebih dahulu di GitHub.
 
 ## Privasi dan Etika
 
